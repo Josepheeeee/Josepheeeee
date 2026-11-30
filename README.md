@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/atlas-terminal-v6.svg" alt="Qingtian Yi (Atlas) — LLM Post-Training & Agent Harness" width="100%">
+<img src="./assets/atlas-terminal-v7.svg" alt="Qingtian Yi (Atlas) — LLM Post-Training & Agent Harness" width="100%">
 
 <p><strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a></p>
 

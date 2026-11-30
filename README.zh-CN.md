@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/atlas-terminal-v6.svg" alt="易擎天 (Atlas) — 大模型后训练与 Agent Harness" width="100%">
+<img src="./assets/atlas-terminal-v7.svg" alt="易擎天 (Atlas) — 大模型后训练与 Agent Harness" width="100%">
 
 <p><a href="./README.md">English</a> · <strong>简体中文</strong></p>
 
