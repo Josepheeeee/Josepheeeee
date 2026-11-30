@@ -16,108 +16,83 @@
 
 **香港中文大学（深圳）** 数据科学理学硕士在读（2028 届；本科 **大连理工大学** 985，专业前 6%）。曾任 **天润云（Tinet Cloud）** AI 智能体算法团队大模型算法实习生，深耕可控多轮轨迹合成、8×H20 27B LoRA SFT 与 vLLM 部署、SFT 数据质量诊断，以及高信度 LLM-as-a-Judge 校准与条件激活细则混合评测。
 
+---
+
+## ✨ 可视化项目展板
+
+> 点击下方任意项目卡片，即可直达对应仓库查看源码、架构图与可复现评测脚本。
+
+### 🛍️ 主打个人项目
+
+<a href="https://github.com/Josepheeeee/globex-shopping-agent">
+  <img src="./assets/card-globex-hero.svg" alt="Globex 跨境电商多轮选购 Agent 与可恢复 Harness 工程" width="100%">
+</a>
+
+<details>
+<summary>📸 展开预览 Globex 七页移动端界面总览（首页 · 商品会话 · 收藏 · 订单 · 长期偏好 · 扩展中心 · 自动化）</summary>
+<br>
+<p align="center">
+  <a href="https://github.com/Josepheeeee/globex-shopping-agent">
+    <img src="https://raw.githubusercontent.com/Josepheeeee/globex-shopping-agent/main/assets/readme/globex-app-overview.png" alt="Globex 七页移动端总览图" width="100%">
+  </a>
+</p>
+</details>
+
+### 🔬 大模型后训练与自动化评测
+
 <table>
 <tr>
 <td width="50%" valign="top">
-
-**核心方向**
-
-<code>大模型后训练（SFT / GRPO）</code> <code>Agent Harness</code><br>
-<code>多轮轨迹合成</code> <code>LLM-as-a-Judge 校准</code><br>
-<code>混合检索与上下文治理</code> <code>失败归因（RCA）</code>
-
+  <a href="https://github.com/Josepheeeee/shopping-process-judge">
+    <img src="./assets/card-process-judge.svg" alt="Shopping Process Judge 购物过程评测" width="100%">
+  </a>
 </td>
 <td width="50%" valign="top">
-
-**工程原则**
-
-确定性安全契约优先于模型结论<br>
-防泄漏留出切分 · 明确标注验证边界<br>
-实验可复现 · 如实披露未显著增益与局限
-
+  <a href="https://github.com/Josepheeeee/retail-agent-eval">
+    <img src="./assets/card-retail-eval.svg" alt="Retail Agent Eval 零售服务 Agent 分层评测" width="100%">
+  </a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/Josepheeeee/foundation-model-eval">
+    <img src="./assets/card-foundation-eval.svg" alt="Foundation Model Eval 基座评测与 LightSFT 数据选择" width="100%">
+  </a>
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/Josepheeeee/shopping-agent-posttraining">
+    <img src="./assets/card-shopalign.svg" alt="ShopAlign 长程购物 Agent 后训练" width="100%">
+  </a>
 </td>
 </tr>
 </table>
+
+### 🧩 系统工程与应用 AI
+
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/Josepheeeee/deepvision-nl2sql">
+    <img src="./assets/card-deepvision.svg" alt="DeepVision NL2SQL" width="100%">
+  </a>
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/Josepheeeee/afac-document-repair">
+    <img src="./assets/card-afac.svg" alt="AFAC 金融文档表格结构修复" width="100%">
+  </a>
+</td>
+</tr>
+</table>
+
+<sub>更多工程仓库：<a href="https://github.com/Josepheeeee/seagate-fail-monitor"><strong>Seagate Fail Monitor</strong></a> —— 基于合成数据的制造质量监控全栈演示（FastAPI + React），支持确定性故障注入与恢复验证。</sub>
 
 ---
 
-## ✨ 代表项目
+## 🧭 闭环工程方法
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img src="./assets/closed-loop-v1.svg" alt="大模型与 Agent 闭环工程方法图" width="100%">
 
-### 🛍️ [Globex · 跨境电商多轮选购 Agent](https://github.com/Josepheeeee/globex-shopping-agent)
-
-基于 `AgentScope 2.x + FastAPI + AG-UI/SSE + React 18` 构建的 DDD 分层多智能体 Runtime 与可复用 `agent-core` 底座。
-
-- **检索与上下文**：`BM25 + Qdrant RRF + Cross-Encoder` 混合精排留出集 **Recall@5 达 98.96%**（较纯向量 +4.17pct）；压力触发式上下文压缩在 36 次长对话复核中实现真实输入 Token 下降 **35.85%**。
-- **护栏与门禁**：四元组无进展循环检测、人工审批幂等扣库存、**472 项确定性安全契约 + 12/12 真实模型冒烟**双轨门禁及 **600 条**按家族留出的 Skill 场景评测。
-
-</td>
-<td width="50%" valign="top">
-
-### ⚖️ [Shopping Process Judge · 购物过程评测](https://github.com/Josepheeeee/shopping-process-judge)
-
-面向长程购物 Agent 轨迹的 Reward v3 稳定性校验与 VitaBench 风格滑动窗口过程裁判工程。
-
-- **设计要点**：10 轮一窗、2 轮重叠，先引用原文再对搜索、候选、证据、决策、终止五维度逐窗打分与向后传递。
-- **严谨边界**：区分无效 reward 与 0 分，锁定数据集 SHA-256 指纹，配套离线规则对比与云端 27B LoRA 训练脚本。
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔍 [Retail Agent Eval · 零售服务 Agent 分层评测](https://github.com/Josepheeeee/retail-agent-eval)
-
-以 τ-bench 零售任务为可执行环境的分层轨迹评分、证据校验与失败归因驱动优化框架。
-
-- **设计要点**：六层业务 Rubric 绑定 `error_type`、`earliest_error_event` 与证据支持级别（`direct / inferred / none`），拒绝强迫模型编造根因。
-- **严谨边界**：将评判尺子校准（盲标包 + 冗长干扰鲁棒性检查）与官方终态通过率严格分离，避免把 Judge 波动误当成助手提升。
-
-</td>
-<td width="50%" valign="top">
-
-### 🧪 [Foundation Model Eval · 基座评测与 LightSFT 选样](https://github.com/Josepheeeee/foundation-model-eval)
-
-固定协议基座能力测量与评测驱动的等预算 LightSFT 数据选择框架（面向 `Qwen3-8B/4B-Base`）。
-
-- **设计要点**：覆盖 GSM8K、SVAMP、MMLU-Pro、BBH、IFEval、HumanEval+ 与 RULER，坚持原生确定性指标、不拼凑无依据总分。
-- **严谨边界**：长度分层等预算 B1 vs 错题加权 B2 对照、防污染检查、LlamaFactory 4 卡 LoRA 配置导出及配对 Bootstrap 95% CI 统计。
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛒 [ShopAlign · 购物 Agent 后训练闭环](https://github.com/Josepheeeee/shopping-agent-posttraining)
-
-面向长程购物 Agent 的可复现 **LoRA SFT + veRL GRPO** 后训练与评测流水线。
-
-- **实测结果**：Baseline **1.0%** → SFT **57.0%** → GRPO **58.5%**，并如实说明当前 SFT→GRPO 差值尚未达到统计显著。
-
-</td>
-<td width="50%" valign="top">
-
-### 🧩 [DeepVision NL2SQL · 有状态查询智能体](https://github.com/Josepheeeee/deepvision-nl2sql)
-
-结合数据表路由、Schema 感知语义解析、受约束 DSL、确定性 SQL 编译与只读 **MCP** 工具的自然语言查询系统。
-
-- **架构亮点**：LLM 专注语义映射，确定性代码牢牢掌控 SQL 结构合法性与只读执行安全边界。
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary>更多工程项目（文档智能与全栈质量监控）</summary>
-<br>
-
-- **[AFAC Document Repair](https://github.com/Josepheeeee/afac-document-repair)** — 面向复杂金融表格的保守式结构修复方案（团队 B 榜第 7，聚焦表头修复与回归覆盖）。
-- **[Seagate Fail Monitor](https://github.com/Josepheeeee/seagate-fail-monitor)** — 基于合成数据的制造质量监控全栈演示（FastAPI + React），支持确定性故障注入与恢复验证。
-
-</details>
+我更愿意保留一条清晰且经过验证的边界，也不会给出看似亮眼却缺乏证据支撑的结论。每个项目 README 都标注了当前实现边界、数据切分口径以及最快的本地复现路径。
 
 ---
 
@@ -155,17 +130,6 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 </p>
 
----
-
-## 🧭 我的工程方法
-
-~~~text
-问题定义 → 明确数据与工具契约 → 可控轨迹合成 / SFT
-        → 确定性 Harness 护栏 → 校准配对评测 → 如实结论
-~~~
-
-我更愿意保留一条清晰且经过验证的边界，也不会给出看似亮眼却缺乏证据支撑的结论。每个项目 README 都标注了当前实现边界、数据切分口径以及最快的本地复现路径。
-
 <div align="center">
-  <sub>感谢访问 · 欢迎通过 <a href="mailto:qingtianyi3@gmail.com">qingtianyi3@gmail.com</a> 联系，或直接浏览上方项目仓库。</sub>
+  <sub>感谢访问 · 欢迎通过 <a href="mailto:qingtianyi3@gmail.com">qingtianyi3@gmail.com</a> 联系，或点击上方项目卡片直达仓库。</sub>
 </div>

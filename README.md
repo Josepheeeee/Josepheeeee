@@ -16,108 +16,83 @@
 
 M.S. candidate in Data Science at **The Chinese University of Hong Kong, Shenzhen** (Class of 2028; B.A. at **Dalian University of Technology**, Top 6%). Previously an LLM Algorithm Intern on the AI Agent Algorithm team at **Tinet Cloud (天润云)**, working across controllable multi-turn trajectory synthesis, 8×H20 27B LoRA SFT / vLLM serving, data quality forensics, and calibrated LLM-as-a-Judge & hybrid rubric evaluation.
 
+---
+
+## ✨ Visual Project Showcase
+
+> Click any card below to inspect the repository, architecture, and reproducible evaluation scripts.
+
+### 🛍️ Flagship Project
+
+<a href="https://github.com/Josepheeeee/globex-shopping-agent">
+  <img src="./assets/card-globex-hero.svg" alt="Globex Shopping Agent — Cross-Border Multi-Turn Shopping Agent and Resumable Harness" width="100%">
+</a>
+
+<details>
+<summary>📸 Preview Globex 7-Screen App UI (Home · Chat · Favorites · Orders · Memory · Extensions · Automations)</summary>
+<br>
+<p align="center">
+  <a href="https://github.com/Josepheeeee/globex-shopping-agent">
+    <img src="https://raw.githubusercontent.com/Josepheeeee/globex-shopping-agent/main/assets/readme/globex-app-overview.png" alt="Globex 7-Screen App Overview" width="100%">
+  </a>
+</p>
+</details>
+
+### 🔬 Post-Training & Automated Evaluation
+
 <table>
 <tr>
 <td width="50%" valign="top">
-
-**Research & Engineering Focus**
-
-<code>LLM Post-Training (SFT / GRPO)</code> <code>Agent Harness</code><br>
-<code>Trajectory Synthesis</code> <code>LLM-as-a-Judge Calibration</code><br>
-<code>Hybrid Retrieval &amp; Context Governance</code> <code>Failure Attribution</code>
-
+  <a href="https://github.com/Josepheeeee/shopping-process-judge">
+    <img src="./assets/card-process-judge.svg" alt="Shopping Process Judge" width="100%">
+  </a>
 </td>
 <td width="50%" valign="top">
-
-**Engineering Principles**
-
-Deterministic safety contracts before model claims<br>
-Leakage-safe holdout splits · explicit verification boundaries<br>
-Reproducible runs · honest reporting of non-significant gains
-
+  <a href="https://github.com/Josepheeeee/retail-agent-eval">
+    <img src="./assets/card-retail-eval.svg" alt="Retail Agent Eval" width="100%">
+  </a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/Josepheeeee/foundation-model-eval">
+    <img src="./assets/card-foundation-eval.svg" alt="Foundation Model Eval" width="100%">
+  </a>
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/Josepheeeee/shopping-agent-posttraining">
+    <img src="./assets/card-shopalign.svg" alt="ShopAlign Shopping Agent Post-Training" width="100%">
+  </a>
 </td>
 </tr>
 </table>
+
+### 🧩 Systems & Applied AI
+
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/Josepheeeee/deepvision-nl2sql">
+    <img src="./assets/card-deepvision.svg" alt="DeepVision NL2SQL" width="100%">
+  </a>
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/Josepheeeee/afac-document-repair">
+    <img src="./assets/card-afac.svg" alt="AFAC Financial Document Repair" width="100%">
+  </a>
+</td>
+</tr>
+</table>
+
+<sub>Also on GitHub: <a href="https://github.com/Josepheeeee/seagate-fail-monitor"><strong>Seagate Fail Monitor</strong></a> — local synthetic-data reproduction of a manufacturing quality-monitoring workflow (FastAPI + React) with deterministic fault injection and recovery.</sub>
 
 ---
 
-## ✨ Featured Work
+## 🧭 How I Build
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img src="./assets/closed-loop-v1.svg" alt="Closed-Loop LLM and Agent Engineering Workflow" width="100%">
 
-### 🛍️ [Globex Shopping Agent](https://github.com/Josepheeeee/globex-shopping-agent)
-
-Cross-border multi-turn shopping agent and resumable harness built with `AgentScope 2.x + FastAPI + AG-UI/SSE + React 18` and reusable `agent-core`.
-
-- **Retrieval & Context:** `BM25 + Qdrant RRF + Cross-Encoder` **Recall@5 98.96%** (+4.17 pct vs. dense); pressure-triggered compaction cuts real input tokens by **35.85%** on a 36-run long-horizon verification split.
-- **Safety & Gates:** 4-tuple loop detection, HITL idempotent stock transactions, **472 deterministic safety contracts + 12/12 real-model smoke checks**, and a **600-case** family-grouped Skill suite.
-
-</td>
-<td width="50%" valign="top">
-
-### ⚖️ [Shopping Process Judge](https://github.com/Josepheeeee/shopping-process-judge)
-
-Reward v3 stabilization and VitaBench-style sliding-window process evaluation for long-horizon shopping trajectories.
-
-- **Design:** 10-turn windows with 2-turn overlap scoring search, candidate selection, evidence grounding, decision making, and termination with quote-first evidence gating.
-- **Discipline:** Separates invalid rewards from zero scores, pins dataset SHA-256 hashes, and pairs offline rule checks with calibrated small-Judge & cloud 27B LoRA scripts.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔍 [Retail Agent Eval](https://github.com/Josepheeeee/retail-agent-eval)
-
-Trustworthy stratified trajectory grading and failure-localized feedback loop for retail service agents on **τ-bench**.
-
-- **Design:** Six-layer business rubric with strict `error_type`, `earliest_error_event`, and evidence support contracts (`direct / inferred / none`) — never forces hallucinated root causes.
-- **Discipline:** Separates ruler calibration (human blind packets + verbosity robustness checks) from official terminal pass rate so Judge drift is never mistaken for agent improvement.
-
-</td>
-<td width="50%" valign="top">
-
-### 🧪 [Foundation Model Eval](https://github.com/Josepheeeee/foundation-model-eval)
-
-Reproducible foundation-model capability measurement and equal-budget, evaluation-driven **LightSFT** data selection (`Qwen3-8B/4B-Base`).
-
-- **Design:** Fixed completion protocols and deterministic grading across GSM8K, SVAMP, MMLU-Pro, BBH, IFEval, HumanEval+, and RULER without inventing arbitrary composite scores.
-- **Discipline:** Length-stratified equal-budget B1 vs. error-weighted B2 selection, contamination checks, LlamaFactory 4-GPU LoRA export, and paired bootstrap 95% CI reporting.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛒 [ShopAlign — Shopping Agent Post-Training](https://github.com/Josepheeeee/shopping-agent-posttraining)
-
-Reproducible **LoRA SFT + veRL GRPO** post-training and evaluation pipeline for long-horizon shopping agents.
-
-- **Measured Result:** Baseline **1.0%** → SFT **57.0%** → GRPO **58.5%**, transparently documenting that the current SFT→GRPO delta is not statistically significant.
-
-</td>
-<td width="50%" valign="top">
-
-### 🧩 [DeepVision NL2SQL](https://github.com/Josepheeeee/deepvision-nl2sql)
-
-Stateful NL2SQL agent combining table routing, schema-aware semantic parsing, constrained DSL, deterministic SQL compilation, and read-only **MCP** tools.
-
-- **Architecture:** The LLM owns semantic mapping while deterministic code strictly enforces SQL syntax, schema contracts, and read-only execution boundaries.
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary>More Engineering Projects (Document AI &amp; Full-Stack Quality Monitoring)</summary>
-<br>
-
-- **[AFAC Document Repair](https://github.com/Josepheeeee/afac-document-repair)** — Conservative table-structure repair for complex financial documents via directional morphology and regression checks (Team B-rank #7).
-- **[Seagate Fail Monitor](https://github.com/Josepheeeee/seagate-fail-monitor)** — Local synthetic-data reproduction of a manufacturing quality-monitoring workflow (FastAPI + React) with deterministic failure injection and recovery paths.
-
-</details>
+I prefer a sharp, verified boundary over an impressive but unsubstantiated headline. Every repository states its exact implementation scope, dataset splits, and the fastest deterministic path to inspect or reproduce it.
 
 ---
 
@@ -155,17 +130,6 @@ Stateful NL2SQL agent combining table routing, schema-aware semantic parsing, co
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 </p>
 
----
-
-## 🧭 How I Build
-
-~~~text
-problem framing → explicit data & tool contracts → controllable synthesis / SFT
-                → deterministic harness guards → calibrated paired evaluation → honest conclusion
-~~~
-
-I prefer a sharp, verified boundary over an impressive but unsubstantiated headline. Every repository states its exact implementation scope, dataset splits, and the fastest deterministic path to inspect or reproduce it.
-
 <div align="center">
-  <sub>Thanks for visiting · Reach out at <a href="mailto:qingtianyi3@gmail.com">qingtianyi3@gmail.com</a> or explore the repositories above.</sub>
+  <sub>Thanks for visiting · Reach out at <a href="mailto:qingtianyi3@gmail.com">qingtianyi3@gmail.com</a> or click any project card above.</sub>
 </div>

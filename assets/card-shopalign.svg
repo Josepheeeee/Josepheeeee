@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="260" viewBox="0 0 590 260" role="img" aria-label="ShopAlign Shopping Agent Post-Training">
+  <defs>
+    <clipPath id="c-sa"><rect x="1" y="1" width="588" height="258" rx="12"/></clipPath>
+    <style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+</style>
+  </defs>
+  <g clip-path="url(#c-sa)">
+    <rect width="590" height="260" fill="#0d1117"/>
+    <rect x="0" y="0" width="590" height="3.5" fill="#3fb950"/>
+
+    <rect x="24" y="20" width="144" height="20" rx="10" fill="#132b23" stroke="#2ea043"/>
+    <text x="96" y="34" class="mono" fill="#7ee787" font-size="10" font-weight="700" text-anchor="middle">LLM POST-TRAINING</text>
+    <text x="566" y="34" class="mono" fill="#8b949e" font-size="10.5" text-anchor="end">shopping-agent-posttraining &#8599;</text>
+
+    <text x="24" y="66" class="sans" fill="#f0f6fc" font-size="19" font-weight="700">ShopAlign &#183; Shopping Post-Training</text>
+    <text x="24" y="88" class="sans" fill="#8b949e" font-size="12.5">Reproducible LoRA SFT + veRL GRPO for long-horizon shopping agents.</text>
+
+    <!-- Visual: Measured Horizontal Bar Chart -->
+    <g transform="translate(24 104)">
+      <rect width="542" height="104" rx="8" fill="#161b22" stroke="#30363d"/>
+      <text x="14" y="20" class="mono" fill="#8b949e" font-size="10">TASK COMPLETION RATE (LONG-HORIZON SHOPPING BENCHMARK)</text>
+
+      <!-- Baseline -->
+      <text x="14" y="44" class="mono" fill="#8b949e" font-size="11">Baseline</text>
+      <rect x="96" y="32" width="320" height="16" rx="4" fill="#0d1117"/>
+      <rect x="96" y="32" width="8" height="16" rx="4" fill="#484f58"/>
+      <text x="428" y="44" class="mono" fill="#8b949e" font-size="11" font-weight="700">1.0%</text>
+
+      <!-- LoRA SFT -->
+      <text x="14" y="68" class="mono" fill="#79c0ff" font-size="11">LoRA SFT</text>
+      <rect x="96" y="56" width="320" height="16" rx="4" fill="#0d1117"/>
+      <rect x="96" y="56" width="228" height="16" rx="4" fill="#388bfd"/>
+      <text x="428" y="68" class="mono" fill="#79c0ff" font-size="11" font-weight="700">57.0%</text>
+
+      <!-- veRL GRPO -->
+      <text x="14" y="92" class="mono" fill="#7ee787" font-size="11">veRL GRPO</text>
+      <rect x="96" y="80" width="320" height="16" rx="4" fill="#0d1117"/>
+      <rect x="96" y="80" width="234" height="16" rx="4" fill="#3fb950"/>
+      <text x="428" y="92" class="mono" fill="#7ee787" font-size="11" font-weight="700">58.5%</text>
+      <text x="476" y="92" class="mono" fill="#8b949e" font-size="9.5">(n.s.)</text>
+    </g>
+
+    <rect x="24" y="222" width="70" height="22" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="59.0" y="237" class="mono" fill="#8b949e" font-size="10.5" text-anchor="middle">LoRA SFT</text>
+    <rect x="102" y="222" width="70" height="22" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="137.0" y="237" class="mono" fill="#8b949e" font-size="10.5" text-anchor="middle">veRL 0.8</text>
+    <rect x="180" y="222" width="48" height="22" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="204.0" y="237" class="mono" fill="#8b949e" font-size="10.5" text-anchor="middle">GRPO</text>
+    <rect x="236" y="222" width="128" height="22" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="300.0" y="237" class="mono" fill="#8b949e" font-size="10.5" text-anchor="middle">Reproducible Eval</text>
+  </g>
+  <rect x="0.5" y="0.5" width="589" height="259" rx="12" fill="none" stroke="#30363d"/>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="275" viewBox="0 0 1200 275" role="img" aria-label="Globex Shopping Agent Showcase">
+  <defs>
+    <linearGradient id="g-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <clipPath id="c-hero"><rect x="1" y="1" width="1198" height="273" rx="12"/></clipPath>
+    <style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+</style>
+  </defs>
+  <g clip-path="url(#c-hero)">
+    <rect width="1200" height="275" fill="#0d1117"/>
+    <rect x="0" y="0" width="1200" height="4" fill="url(#g-accent)"/>
+
+    <!-- Header -->
+    <rect x="28" y="24" width="196" height="22" rx="11" fill="#13233a" stroke="#1f6feb" stroke-width="1"/>
+    <text x="126" y="39" class="mono" fill="#79c0ff" font-size="10.5" font-weight="700" text-anchor="middle">FLAGSHIP &#183; AGENT HARNESS</text>
+    <text x="238" y="39" class="mono" fill="#8b949e" font-size="11">globex-shopping-agent</text>
+
+    <text x="28" y="76" class="sans" fill="#f0f6fc" font-size="23" font-weight="700">Globex &#183; Cross-Border Shopping Agent</text>
+    <text x="28" y="100" class="sans" fill="#8b949e" font-size="13">DDD multi-agent runtime &#183; multimodal ingress, hybrid RAG, compaction &amp; HITL trade.</text>
+
+    <!-- 4-Stage Visual Flow -->
+    <g transform="translate(28 122)">
+      <rect x="0" y="0" width="152" height="84" rx="8" fill="#161b22" stroke="#30363d"/>
+      <text x="12" y="22" class="mono" fill="#79c0ff" font-size="10.5" font-weight="700">01 INGRESS</text>
+      <text x="12" y="42" class="sans" fill="#e6edf3" font-size="12" font-weight="600">Multimodal + Freeze</text>
+      <text x="12" y="60" class="mono" fill="#8b949e" font-size="10">Image / ASR / AG-UI</text>
+      <text x="12" y="74" class="mono" fill="#8b949e" font-size="10">ContextVar Snapshot</text>
+
+      <path d="M156 42 H172 M168 38 L173 42 L168 46" fill="none" stroke="#58a6ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect x="176" y="0" width="152" height="84" rx="8" fill="#161b22" stroke="#30363d"/>
+      <text x="188" y="22" class="mono" fill="#a5d6ff" font-size="10.5" font-weight="700">02 RETRIEVAL</text>
+      <text x="188" y="42" class="sans" fill="#e6edf3" font-size="12" font-weight="600">Memory &amp; Hybrid</text>
+      <text x="188" y="60" class="mono" fill="#8b949e" font-size="10">SQLite Mem + Skills</text>
+      <text x="188" y="74" class="mono" fill="#8b949e" font-size="10">BM25+Qdrant+Rerank</text>
+
+      <path d="M332 42 H348 M344 38 L349 42 L344 46" fill="none" stroke="#a371f7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect x="352" y="0" width="152" height="84" rx="8" fill="#161b22" stroke="#30363d"/>
+      <text x="364" y="22" class="mono" fill="#d2a8ff" font-size="10.5" font-weight="700">03 HARNESS</text>
+      <text x="364" y="42" class="sans" fill="#e6edf3" font-size="12" font-weight="600">Guards &amp; Trade</text>
+      <text x="364" y="60" class="mono" fill="#8b949e" font-size="10">Loop + Compaction</text>
+      <text x="364" y="74" class="mono" fill="#8b949e" font-size="10">HITL CAS Idempotent</text>
+
+      <path d="M508 42 H524 M520 38 L525 42 L520 46" fill="none" stroke="#3fb950" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect x="528" y="0" width="152" height="84" rx="8" fill="#161b22" stroke="#30363d"/>
+      <text x="540" y="22" class="mono" fill="#7ee787" font-size="10.5" font-weight="700">04 EVAL LOOP</text>
+      <text x="540" y="42" class="sans" fill="#e6edf3" font-size="12" font-weight="600">Gates &amp; Replay</text>
+      <text x="540" y="60" class="mono" fill="#8b949e" font-size="10">OTel + Langfuse</text>
+      <text x="540" y="74" class="mono" fill="#8b949e" font-size="10">Zero-Leak Holdout</text>
+    </g>
+
+    <!-- Bottom Tech Pills -->
+    <rect x="28" y="232" width="109" height="22" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="82.5" y="247" class="mono" fill="#8b949e" font-size="10.5" text-anchor="middle">AgentScope 2.x</text>
+    <rect x="145" y="232" width="63" height="22" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="176.5" y="247" class="mono" fill="#8b949e" font-size="10.5" text-anchor="middle">FastAPI</text>
+    <rect x="216" y="232" width="89" height="22" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="260.5" y="247" class="mono" fill="#8b949e" font-size="10.5" text-anchor="middle">AG-UI / SSE</text>
+    <rect x="313" y="232" width="102" height="22" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="364.0" y="247" class="mono" fill="#8b949e" font-size="10.5" text-anchor="middle">Qdrant + BM25</text>
+    <rect x="423" y="232" width="102" height="22" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="474.0" y="247" class="mono" fill="#8b949e" font-size="10.5" text-anchor="middle">Redis Streams</text>
+    <rect x="533" y="232" width="115" height="22" rx="11" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="590.5" y="247" class="mono" fill="#8b949e" font-size="10.5" text-anchor="middle">Langfuse / OTel</text>
+
+    <!-- Vertical Divider -->
+    <line x1="734" y1="24" x2="734" y2="251" stroke="#21262d" stroke-width="1"/>
+
+    <!-- Right KPI 2x2 Grid -->
+    <g transform="translate(758 24)">
+      <text x="0" y="14" class="mono" fill="#8b949e" font-size="11" letter-spacing="1.2">MEASURED BENCHMARK SNAPSHOTS</text>
+
+      <rect x="0" y="28" width="200" height="88" rx="8" fill="#161b22" stroke="#30363d"/>
+      <text x="16" y="58" class="mono" fill="#3fb950" font-size="24" font-weight="700">98.96%</text>
+      <text x="16" y="80" class="sans" fill="#e6edf3" font-size="12.5" font-weight="600">Hybrid Recall@5</text>
+      <text x="16" y="99" class="mono" fill="#8b949e" font-size="10.5">+4.17 pct vs dense</text>
+
+      <rect x="214" y="28" width="200" height="88" rx="8" fill="#161b22" stroke="#30363d"/>
+      <text x="230" y="58" class="mono" fill="#58a6ff" font-size="24" font-weight="700">-35.85%</text>
+      <text x="230" y="80" class="sans" fill="#e6edf3" font-size="12.5" font-weight="600">Real Input Tokens</text>
+      <text x="230" y="99" class="mono" fill="#8b949e" font-size="10.5">36-run long-horizon</text>
+
+      <rect x="0" y="128" width="200" height="88" rx="8" fill="#161b22" stroke="#30363d"/>
+      <text x="16" y="158" class="mono" fill="#d2a8ff" font-size="22" font-weight="700">472 + 12/12</text>
+      <text x="16" y="180" class="sans" fill="#e6edf3" font-size="12.5" font-weight="600">Dual-Track Gate</text>
+      <text x="16" y="199" class="mono" fill="#8b949e" font-size="10.5">Contracts + Live Smoke</text>
+
+      <rect x="214" y="128" width="200" height="88" rx="8" fill="#161b22" stroke="#30363d"/>
+      <text x="230" y="158" class="mono" fill="#f0883e" font-size="24" font-weight="700">600 Cases</text>
+      <text x="230" y="180" class="sans" fill="#e6edf3" font-size="12.5" font-weight="600">Skill Eval Suite</text>
+      <text x="230" y="199" class="mono" fill="#8b949e" font-size="10.5">240 dev / 360 holdout</text>
+
+      <text x="414" y="236" class="mono" fill="#58a6ff" font-size="11" text-anchor="end">Explore repository &#8594;</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="274" rx="12" fill="none" stroke="#30363d"/>
+</svg>
