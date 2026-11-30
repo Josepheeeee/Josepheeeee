@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="DeepVision NL2SQL">
+  <defs>
+    <clipPath id="c-dvw"><rect x="1" y="1" width="1198" height="148" rx="12"/></clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#c-dvw)">
+    <rect width="1200" height="150" fill="#0d1117"/>
+    <rect x="0" y="0" width="1200" height="3.5" fill="#58a6ff"/>
+
+    <!-- Left side info -->
+    <rect x="28" y="20" width="154" height="20" rx="10" fill="#13233a" stroke="#1f6feb"/>
+    <text x="105" y="34" class="mono" fill="#79c0ff" font-size="10" font-weight="700" text-anchor="middle">STATEFUL NL2SQL &#183; MCP</text>
+    <text x="196" y="34" class="mono" fill="#8b949e" font-size="10.5">deepvision-nl2sql</text>
+
+    <text x="28" y="68" class="sans" fill="#f0f6fc" font-size="20" font-weight="700">DeepVision NL2SQL</text>
+    <text x="28" y="92" class="sans" fill="#8b949e" font-size="12.5">LLM owns semantic mapping; deterministic code strictly owns SQL syntax and safety boundaries.</text>
+
+    <!-- Bottom tags -->
+    <g transform="translate(28 110)" class="mono" font-size="10.5" text-anchor="middle">
+      <rect x="0" y="0" width="68" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text x="34" y="15" fill="#8b949e">NL2SQL</text>
+      <rect x="76" y="0" width="122" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text x="137" y="15" fill="#8b949e">Constrained DSL</text>
+      <rect x="206" y="0" width="110" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text x="261" y="15" fill="#8b949e">Read-Only MCP</text>
+      <rect x="324" y="0" width="66" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text x="357" y="15" fill="#8b949e">Python</text>
+    </g>
+
+    <!-- Divider -->
+    <line x1="600" y1="20" x2="600" y2="132" stroke="#21262d" stroke-width="1"/>
+
+    <!-- Right side visual pipeline -->
+    <g transform="translate(626 24)">
+      <text x="0" y="12" class="mono" fill="#8b949e" font-size="10.5" letter-spacing="1.1">DETERMINISTIC EXECUTION PIPELINE</text>
+      <text x="546" y="12" class="mono" fill="#58a6ff" font-size="10.5" text-anchor="end">Explore repository &#8594;</text>
+
+      <g transform="translate(0 30)" class="mono" font-size="10.5" text-anchor="middle">
+        <rect x="0" y="0" width="118" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+        <text x="59" y="24" fill="#c9d1d9" font-weight="700">Table Route</text>
+        <text x="59" y="42" fill="#8b949e" font-size="9.5">Schema-Aware</text>
+
+        <path d="M123 29 H138 M134 25 L139 29 L134 33" fill="none" stroke="#58a6ff" stroke-width="1.5"/>
+
+        <rect x="143" y="0" width="118" height="58" rx="8" fill="#161b22" stroke="#1f6feb"/>
+        <text x="202" y="24" fill="#79c0ff" font-weight="700">Constrained</text>
+        <text x="202" y="42" fill="#8b949e" font-size="9.5">Semantic DSL</text>
+
+        <path d="M266 29 H281 M277 25 L282 29 L277 33" fill="none" stroke="#58a6ff" stroke-width="1.5"/>
+
+        <rect x="286" y="0" width="118" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+        <text x="345" y="24" fill="#a5d6ff" font-weight="700">SQL Compiler</text>
+        <text x="345" y="42" fill="#8b949e" font-size="9.5">Deterministic</text>
+
+        <path d="M409 29 H424 M420 25 L425 29 L420 33" fill="none" stroke="#3fb950" stroke-width="1.5"/>
+
+        <rect x="429" y="0" width="117" height="58" rx="8" fill="#132b23" stroke="#2ea043"/>
+        <text x="487.5" y="24" fill="#7ee787" font-weight="700">MCP Tools</text>
+        <text x="487.5" y="42" fill="#7ee787" font-size="9.5">Read-Only Safe</text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="149" rx="12" fill="none" stroke="#30363d"/>
+</svg>

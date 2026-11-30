@@ -67,24 +67,11 @@
 </tr>
 </table>
 
-### 🧩 系统工程与应用 AI
+### 🧩 有状态工具调用与 NL2SQL
 
-<table>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/Josepheeeee/deepvision-nl2sql">
-    <img src="./assets/card-deepvision.svg" alt="DeepVision NL2SQL" width="100%">
-  </a>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/Josepheeeee/afac-document-repair">
-    <img src="./assets/card-afac.svg" alt="AFAC 金融文档表格结构修复" width="100%">
-  </a>
-</td>
-</tr>
-</table>
-
-<sub>更多工程仓库：<a href="https://github.com/Josepheeeee/seagate-fail-monitor"><strong>Seagate Fail Monitor</strong></a> —— 基于合成数据的制造质量监控全栈演示（FastAPI + React），支持确定性故障注入与恢复验证。</sub>
+<a href="https://github.com/Josepheeeee/deepvision-nl2sql">
+  <img src="./assets/card-deepvision-wide.svg" alt="DeepVision NL2SQL 有状态查询智能体与只读 MCP 工具" width="100%">
+</a>
 
 ---
 

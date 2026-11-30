@@ -67,24 +67,11 @@ M.S. candidate in Data Science at **The Chinese University of Hong Kong, Shenzhe
 </tr>
 </table>
 
-### 🧩 Systems & Applied AI
+### 🧩 Stateful Tool-Use &amp; NL2SQL
 
-<table>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/Josepheeeee/deepvision-nl2sql">
-    <img src="./assets/card-deepvision.svg" alt="DeepVision NL2SQL" width="100%">
-  </a>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/Josepheeeee/afac-document-repair">
-    <img src="./assets/card-afac.svg" alt="AFAC Financial Document Repair" width="100%">
-  </a>
-</td>
-</tr>
-</table>
-
-<sub>Also on GitHub: <a href="https://github.com/Josepheeeee/seagate-fail-monitor"><strong>Seagate Fail Monitor</strong></a> — local synthetic-data reproduction of a manufacturing quality-monitoring workflow (FastAPI + React) with deterministic fault injection and recovery.</sub>
+<a href="https://github.com/Josepheeeee/deepvision-nl2sql">
+  <img src="./assets/card-deepvision-wide.svg" alt="DeepVision NL2SQL — Stateful NL2SQL Agent with Constrained DSL and Read-Only MCP Tools" width="100%">
+</a>
 
 ---
 
